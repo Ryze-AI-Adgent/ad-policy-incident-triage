@@ -1,0 +1,78 @@
+[
+  {
+    "ad_id": "ad-101",
+    "observed_on": "2026-03-11",
+    "policy_summary": {
+      "approval_status": "DISAPPROVED",
+      "policy_topic_entries": [
+        {
+          "topic": "DESTINATION_NOT_WORKING",
+          "evidences": [
+            {
+              "note": "Synthetic destination check"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "ad_id": "ad-102",
+    "observed_on": "2026-03-11",
+    "policy_summary": {
+      "approval_status": "DISAPPROVED",
+      "policy_topic_entries": [
+        {
+          "topic": "DESTINATION_NOT_WORKING",
+          "evidences": [
+            {
+              "note": "Synthetic landing page unavailable"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "ad_id": "ad-103",
+    "observed_on": "2026-03-11",
+    "policy_summary": {
+      "approval_status": "DISAPPROVED",
+      "policy_topic_entries": [
+        {
+          "topic": "EDITORIAL",
+          "evidences": [
+            {
+              "note": "Synthetic capitalization issue"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "ad_id": "ad-101",
+    "observed_on": "2026-03-12",
+    "policy_summary": {
+      "approval_status": "DISAPPROVED",
+      "policy_topic_entries": [
+        {
+          "topic": "DESTINATION_NOT_WORKING",
+          "evidences": [
+            {
+              "note": "Synthetic second inspection"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "ad_id": "ad-104",
+    "observed_on": "2026-03-12",
+    "policy_summary": {
+      "approval_status": "APPROVED",
+      "policy_topic_entries": []
+    }
+  }
+]

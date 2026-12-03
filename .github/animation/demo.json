@@ -1,0 +1,23 @@
+{
+  "title": "Group ad policy incidents",
+  "mode": "Local JSON / synthetic approval and disapproval history",
+  "command": "python triage.py examples/policy_summary.json queue.csv",
+  "result": [
+    [
+      "green",
+      "2 topic groups | 3/4 unique ads affected"
+    ],
+    [
+      "text",
+      "Created queue.csv"
+    ],
+    [
+      "text",
+      "Each row preserves the source JSON evidence pointer."
+    ]
+  ],
+  "exit_code": 0,
+  "footer": "Selected fields from the actual output of the synthetic fixture.",
+  "alt": "The queue groups two policy reasons and links three ads to their newest evidence.",
+  "capture_source_commit": "ca5c567bbc8339ba7f304d65048a20800f082e19"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "N10",
+  "title": "Ad policy incident triage",
+  "prompt": "Turn saved disapprovals into a review queue.",
+  "left_title": "Manual policy review",
+  "right_title": "Ryze AI + local workflow",
+  "left_steps": [
+    "Open the saved policy topic snapshot",
+    "Group disapprovals by reported topic",
+    "Collect evidence pointers for the review queue"
+  ],
+  "right_steps": [
+    "Select the snapshot and queue output path",
+    "Run triage.py to group rows and evidence"
+  ],
+  "left_note": "Keep the original evidence path per row.",
+  "right_note": "Synthetic snapshot; no appeal or ad changes.",
+  "right_kind": "related",
+  "result_title": "Review queue from policy snapshot",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Destination not working",
+      "2 rows"
+    ],
+    [
+      "Editorial",
+      "1 row"
+    ],
+    [
+      "Unique ads affected",
+      "3 / 4"
+    ]
+  ],
+  "evidence": "README.md#quick-start; triage.py; examples/policy_summary.json",
+  "icon": "logo-sq.png",
+  "left_action": "manual",
+  "files": [],
+  "left_origin": "Saved policy snapshot",
+  "left_target": "Manual review queue",
+  "left_button": "Group policy flags",
+  "right_actor": "Ryze AI",
+  "right_state": "Connected in sample",
+  "right_button": "Build queue",
+  "right_progress": "Use delivery context alongside local incident triage",
+  "right_done": "Use delivery context alongside local incident triage",
+  "right_platform": "Google Ads",
+  "right_workflow": "related",
+  "right_prompt": "Review delivery for the affected campaign",
+  "right_connect_button": "Connect source",
+  "right_result_title": "Local result: Review queue from policy snapshot",
+  "right_result_context": "Local tool output"
+}

@@ -1,0 +1,4 @@
+Ryze Ads Policy Incident Triage
+Copyright (c) 2026 guyfinland60-cpu
+
+Original Python triage tool and synthetic fixtures. Field names and workflow context were informed by https://developers.google.com/google-ads/api/samples/get-all-disapproved-ads and https://support.google.com/google-ads/answer/9338593. The JSON envelope is local to this package. No Google sample code was included.

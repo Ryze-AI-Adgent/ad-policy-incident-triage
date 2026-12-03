@@ -1,0 +1,49 @@
+{
+  "id": "N10",
+  "title": "Ad policy incident triage",
+  "prompt": "Turn saved disapprovals into a review queue.",
+  "left_title": "Manual policy review",
+  "right_title": "Local triage CLI",
+  "left_steps": [
+    "Open the saved policy topic snapshot",
+    "Group disapprovals by reported topic",
+    "Copy evidence pointers into a queue"
+  ],
+  "right_steps": [
+    "Select the snapshot and queue output path",
+    "Run triage.py to group rows and evidence"
+  ],
+  "left_note": "Keep the original evidence path per row.",
+  "right_note": "Synthetic snapshot; no appeal or ad changes.",
+  "right_kind": "verified_local",
+  "result_title": "Review queue from policy snapshot",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Destination not working",
+      "2 rows"
+    ],
+    [
+      "Editorial",
+      "1 row"
+    ],
+    [
+      "Unique ads affected",
+      "3 / 4"
+    ]
+  ],
+  "evidence": "README.md#quick-start; triage.py; examples/policy_summary.json",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "policy_summary.json"
+  ],
+  "left_origin": "Saved policy snapshot",
+  "left_target": "Manual review queue",
+  "left_button": "Group policy flags",
+  "right_actor": "Policy triage CLI",
+  "right_state": "Snapshot selected",
+  "right_button": "Build queue",
+  "right_progress": "Grouping flags and evidence",
+  "right_done": "Two topic groups ready"
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "ad_id": "ad-101",
+    "observed_on": "2026-03-11",
+    "policy_summary": {
+      "approval_status": "DISAPPROVED",
+      "policy_topic_entries": [
+        {
+          "topic": "EDITORIAL",
+          "evidences": []
+        }
+      ]
+    }
+  }
+]
